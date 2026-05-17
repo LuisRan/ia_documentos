@@ -1,0 +1,34 @@
+{
+  "doc_id": "cb7285e8-a565-4af6-a8f0-71e114299014",
+  "user_id": "usuario_local",
+  "tipo_documento": "pasaporte",
+  "datos": {
+    "nombre_completo": "ENIO FERNANDO CEJUDO AYALA",
+    "primer_apellido": "CEJUDO AYALA",
+    "segundo_apellido": null,
+    "nombres": "ENIO FERNANDO",
+    "curp": "CEAE511124HDFJYN03",
+    "fecha_nacimiento": "24/11/1951",
+    "sexo": "H",
+    "numero_pasaporte": "G08103919",
+    "tipo_pasaporte": "P",
+    "pais_expedicion": "MEX",
+    "nacionalidad": "MEXICANA",
+    "lugar_nacimiento": "MEXICO, D.F.",
+    "fecha_expedicion": "03/11/2011",
+    "fecha_caducidad": "11/03/2014",
+    "mrz_linea1": "P<MEXCEJUDOAYALAENIOFERNANDOM081039195MEX5111246M1411030",
+    "mrz_linea2": null,
+    "observaciones": null
+  },
+  "metadatos": {
+    "ruta_texto_crudo": "/Users/luis/Documents/ia_documentos/data/output/raw_text/cb7285e8-a565-4af6-a8f0-71e114299014.md",
+    "adaptador_usado": "ollama_qwen2.5_7b",
+    "pipeline_version": "0.2.0",
+    "timestamp_procesamiento": "2026-04-26T19:39:20.956423",
+    "hash_sha256": "e9c8bf83c4e2f338e6b111ef7c734306c68005221b8ce3b213c17336ae70da13",
+    "tiempo_procesamiento_ms": 82149,
+    "errores_validacion": []
+  },
+  "datos_adicionales": {}
+}

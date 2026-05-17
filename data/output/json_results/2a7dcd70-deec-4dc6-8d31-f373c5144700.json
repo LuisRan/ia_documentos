@@ -1,0 +1,36 @@
+{
+  "doc_id": "2a7dcd70-deec-4dc6-8d31-f373c5144700",
+  "user_id": "usuario_local",
+  "tipo_documento": "ine",
+  "datos": {
+    "nombre_completo": "PAULINA BARAJAS DE LA CRUZ",
+    "primer_apellido": "BARAJAS",
+    "segundo_apellido": "DE LA CRUZ",
+    "nombres": "PAULINA",
+    "curp": "BACP940622MQTRRLO8",
+    "fecha_nacimiento": "22/06/1994",
+    "sexo": "M",
+    "clave_elector": "BRCRPL94062222M400",
+    "domicilio_calle": "COL LAZARO CARDENAS 76087",
+    "domicilio_colonia": null,
+    "domicilio_municipio_ciudad": "QUERETARO, QRO",
+    "domicilio": "COL LAZARO CARDENAS 76087\nQUERETARO, QRO",
+    "estado": "22",
+    "municipio": "014",
+    "localidad": null,
+    "seccion": "0514",
+    "año_registro": null,
+    "año_emision": "2014",
+    "año_vigencia": "2024"
+  },
+  "metadatos": {
+    "ruta_texto_crudo": "/Users/luis/Documents/ia_documentos/data/output/raw_text/2a7dcd70-deec-4dc6-8d31-f373c5144700.md",
+    "adaptador_usado": "ollama_qwen2.5_7b",
+    "pipeline_version": "0.2.0",
+    "timestamp_procesamiento": "2026-04-28T03:46:14.149295",
+    "hash_sha256": "b3abdce7bbbb7179c142364664fe6293751d27fb506bc47b06954f6d3072b2b3",
+    "tiempo_procesamiento_ms": 91695,
+    "errores_validacion": []
+  },
+  "datos_adicionales": {}
+}

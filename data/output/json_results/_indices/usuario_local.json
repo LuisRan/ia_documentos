@@ -1,0 +1,45 @@
+{
+  "user_id": "usuario_local",
+  "documentos": [
+    {
+      "doc_id": "35b91416-b747-4dbf-bb56-f6f83911181e",
+      "tipo_documento": "acta_nacimiento",
+      "timestamp": "2026-04-26T18:55:22.477943"
+    },
+    {
+      "doc_id": "f9b3d93f-28d3-40cc-a14f-61eda11e9166",
+      "tipo_documento": "ine",
+      "timestamp": "2026-04-26T18:58:37.100298"
+    },
+    {
+      "doc_id": "c00868f3-c2bc-41e9-bca7-5244f37d0c98",
+      "tipo_documento": "pasaporte",
+      "timestamp": "2026-04-26T19:02:33.780499"
+    },
+    {
+      "doc_id": "4ab063dc-8aed-416d-8e28-9a956fc1c435",
+      "tipo_documento": "acta_nacimiento",
+      "timestamp": "2026-04-26T19:33:35.116893"
+    },
+    {
+      "doc_id": "3e0a3627-a5eb-415f-8e44-1ae975c9d4f9",
+      "tipo_documento": "curp",
+      "timestamp": "2026-04-26T19:35:17.779049"
+    },
+    {
+      "doc_id": "fd821a8e-b8e3-4e65-94af-f8b0b31820a9",
+      "tipo_documento": "ine",
+      "timestamp": "2026-04-26T19:37:27.080788"
+    },
+    {
+      "doc_id": "cb7285e8-a565-4af6-a8f0-71e114299014",
+      "tipo_documento": "pasaporte",
+      "timestamp": "2026-04-26T19:39:20.956423"
+    },
+    {
+      "doc_id": "2a7dcd70-deec-4dc6-8d31-f373c5144700",
+      "tipo_documento": "ine",
+      "timestamp": "2026-04-28T03:46:14.149295"
+    }
+  ]
+}
